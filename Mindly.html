@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three Pillars of Wellness</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8fafc;
+            color: #334155;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .wellness-section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: #0f172a;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .section-header p {
+            font-size: 1.2rem;
+            color: #64748b;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .pillars-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .pillar {
+            background: white;
+            border-radius: 16px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            flex: 1;
+            min-width: 300px;
+            max-width: 350px;
+        }
+
+        .pillar:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .icon-container {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 2.2rem;
+        }
+
+        .pillar-1 .icon-container {
+            background-color: rgba(14, 165, 233, 0.1);
+            color: #0ea5e9;
+        }
+
+        .pillar-2 .icon-container {
+            background-color: rgba(16, 185, 129, 0.1);
+            color: #10b981;
+        }
+
+        .pillar-3 .icon-container {
+            background-color: rgba(99, 102, 241, 0.1);
+            color: #6366f1;
+        }
+
+        .pillar h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #0f172a;
+            font-weight: 600;
+        }
+
+        .pillar p {
+            color: #64748b;
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .pillars-container {
+                gap: 25px;
+            }
+            
+            .pillar {
+                min-width: 280px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section-header h2 {
+                font-size: 2rem;
+            }
+            
+            .section-header p {
+                font-size: 1.1rem;
+            }
+            
+            .pillar {
+                min-width: 100%;
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .wellness-section {
+                padding: 40px 15px;
+            }
+            
+            .section-header {
+                margin-bottom: 40px;
+            }
+            
+            .pillar {
+                padding: 30px 20px;
+            }
+            
+            .icon-container {
+                width: 80px;
+                height: 80px;
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="wellness-section">
+        <div class="section-header">
+            <h2>Three Pillars of Wellness</h2>
+            <p>Our holistic approach to mental wellness combines modern techniques with proven practices</p>
+        </div>
+        
+        <div class="pillars-container">
+            <div class="pillar pillar-1">
+                <div class="icon-container">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3>Mindful Awareness</h3>
+                <p>Develop greater self-awareness through mindfulness practices and meditation techniques that help you stay present and centered.</p>
+            </div>
+            
+            <div class="pillar pillar-2">
+                <div class="icon-container">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Community Support</h3>
+                <p>Connect with a supportive community of peers who understand your journey and provide encouragement and shared experiences.</p>
+            </div>
+            
+            <div class="pillar pillar-3">
+                <div class="icon-container">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <h3>Practical Tools</h3>
+                <p>Access evidence-based tools and resources to manage stress, build resilience, and develop healthy coping strategies.</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
